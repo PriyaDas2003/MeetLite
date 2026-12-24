@@ -37,7 +37,7 @@ export default function PersistentChat({
     const loadHistory = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/messages/${roomId}`
+          `https://meetlite-backend-cqmi.onrender.com/api/messages/${roomId}`
         );
 
         if (!response.ok) {
@@ -111,7 +111,7 @@ export default function PersistentChat({
       await send(message);
 
       const response = await fetch(
-        "http://localhost:5000/api/messages",
+        "https://meetlite-backend-cqmi.onrender.com/api/messages",
         {
           method: "POST",
           headers: {

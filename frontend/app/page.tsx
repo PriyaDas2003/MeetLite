@@ -15,7 +15,7 @@ export default function Home() {
 
       const newRoomId = crypto.randomUUID().slice(0, 8);
 
-      const response = await fetch("http://localhost:5000/api/meetings", {
+      const response = await fetch("https://meetlite-backend-cqmi.onrender.com/api/meetings", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

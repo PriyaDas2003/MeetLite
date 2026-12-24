@@ -39,7 +39,7 @@ function MeetingRoomContent() {
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/token",
+        "https://meetlite-backend-cqmi.onrender.com/api/token",
         {
           method: "POST",
           headers: {
@@ -92,7 +92,7 @@ function MeetingRoomContent() {
     try {
       if (participantId) {
         const response = await fetch(
-          `http://localhost:5000/api/participants/${participantId}/leave`,
+          `https://meetlite-backend-cqmi.onrender.com/api/participants/${participantId}/leave`,
           {
             method: "PATCH",
           }
